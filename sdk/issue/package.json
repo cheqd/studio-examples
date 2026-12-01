@@ -1,0 +1,38 @@
+{
+	"name": "cheqd-sdk-example-issue",
+	"version": "1.0.0",
+	"private": true,
+	"description": "cheqd Studio credentials journey, issue stage: a runnable Credo example for cheqd testnet",
+	"license": "Apache-2.0",
+	"type": "module",
+	"engines": {
+		"node": ">=20.19"
+	},
+	"scripts": {
+		"start": "node issue.mjs",
+		"dry-run": "node issue.mjs --dry-run",
+		"check": "node --check issue.mjs && tsc --noEmit -p tsconfig.json"
+	},
+	"dependencies": {
+		"@cosmjs/proto-signing": "0.36.2",
+		"@cosmjs/stargate": "0.36.2",
+		"@credo-ts/askar": "0.7.4",
+		"@credo-ts/cheqd": "0.7.4",
+		"@credo-ts/core": "0.7.4",
+		"@credo-ts/node": "0.7.4",
+		"@credo-ts/openid4vc": "0.7.4",
+		"@openwallet-foundation/askar-nodejs": "0.6.1",
+		"@openwallet-foundation/askar-shared": "0.6.1",
+		"express": "5.3.0"
+	},
+	"devDependencies": {
+		"@types/node": "22.19.1",
+		"typescript": "5.9.3"
+	},
+	"allowScripts": {
+		"@openwallet-foundation/askar-nodejs@0.6.1": true,
+		"koffi@2.16.4": true,
+		"secp256k1": false,
+		"cbor-extract": false
+	}
+}
