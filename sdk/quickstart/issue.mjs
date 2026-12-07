@@ -14,6 +14,7 @@ const { didState } = await issuer.dids.create({
     createKey: { type: { kty: 'OKP', crv: 'Ed25519' } },
   },
 })
+if (didState.state !== 'finished') throw new Error(didState.reason)
 console.log('Issuer DID  ', didState.did)
 
 // 2. Say what you issue
