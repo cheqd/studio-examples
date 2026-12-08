@@ -1,7 +1,7 @@
 # Quickstart: issue a credential with Credo
 
-The shortest working version of the journey, and the code in the "Issue your first credential" video. It creates an
-issuer `did:cheqd` on testnet, offers a credential over OpenID4VCI, and has a wallet accept and verify it.
+The shortest working version of the journey. It creates an issuer `did:cheqd` on testnet, offers a credential over
+OpenID4VCI, and has a wallet accept and verify it.
 
 | File             | What it does                                                          |
 | ---------------- | --------------------------------------------------------------------- |
