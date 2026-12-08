@@ -1,7 +1,6 @@
 # cheqd Studio examples
 
-Runnable example projects for [cheqd Studio](https://studio.cheqd.net). Each project runs on its own and ends with a
-self-check.
+Runnable example projects for [cheqd Studio](https://studio.cheqd.net). Each project runs on its own.
 
 | Folder         | What it shows                                                                                       |
 | -------------- | --------------------------------------------------------------------------------------------------- |

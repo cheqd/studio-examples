@@ -11,6 +11,9 @@ folder and run it. Each ends with a self-check and exits non-zero if anything fa
 | Hold   | [`hold`](./hold/)     | Holder `did:key`, accepting the offer, storing the credential                                    |
 | Verify | [`verify`](./verify/) | Verifier `did:cheqd`, OpenID4VP request for one claim, trusted issuer, tampering and revocation  |
 
+New to Credo? Start with the [`quickstart`](./quickstart/): the same journey in a few short files, without the
+self-checks, status list or faucet request.
+
 ## Testnet only
 
 The examples use cheqd testnet and the staging Studio API, `https://studio-api-staging.cheqd.net`. They refuse to run
