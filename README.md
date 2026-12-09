@@ -2,12 +2,13 @@
 
 Runnable example projects for [cheqd Studio](https://studio.cheqd.net). Each project runs on its own.
 
-| Folder         | What it shows                                                                                       |
-| -------------- | --------------------------------------------------------------------------------------------------- |
-| [`sdk`](./sdk) | Issue, hold and verify credentials with the Credo SDK on cheqd testnet: one project for each stage |
+| Folder                                             | What it shows                                                                                       |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| [`sdk`](./sdk)                                     | Issue, hold and verify credentials with the Credo SDK on cheqd testnet: one project for each stage  |
+| [`agents/agent-held-key`](./agents/agent-held-key) | Preview: an agent registers its own key, and an MCP server accepts a KYA-OS delegation only from it |
 
-The examples run against cheqd **testnet** and the staging Studio API only. See [`sdk/README.md`](./sdk/README.md) to
-get started.
+The examples run on cheqd **testnet** only. See [`sdk/README.md`](./sdk/README.md) to get started, and each folder's
+README for what it needs.
 
 ## Licence
 
