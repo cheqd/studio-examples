@@ -1,0 +1,3 @@
+# The agent's private key and the delegation it was given: never commit them
+agent-key.json
+delegation.jwt
